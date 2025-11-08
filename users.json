@@ -1,0 +1,14 @@
+{
+  "karth& C:/Users/LENOVO/AppData/Local/Microsoft/WindowsApps/python3.13.exe c:/Users/LENOVO/Desktop/aiap/assignment-5/task1.py": {
+    "salt": "pqF5Qo0K02fBAbReyW4bNg==",
+    "iterations": 200000,
+    "hash": "rjDLvlCHwjtrl2hOw2MlyZyIm2MuYc9n9J49mO9X2zc=",
+    "algo": "pbkdf2_sha256"
+  },
+  "karthik": {
+    "salt": "PwtwnNzeu7inc0/U3gKlww==",
+    "iterations": 200000,
+    "hash": "P3ARG0oefAesaGLOf5xJxGcAQvIq4SW5TIqgXJZ0vck=",
+    "algo": "pbkdf2_sha256"
+  }
+}
